@@ -59,6 +59,10 @@
 
 表情包图片和标注数据完全开源，对编程感兴趣的小伙伴，可以用开放数据源开发微信小程序，制作爬虫Demo，作为机器学习数据源，都是可以的！
 
+## 推广链接
+
+[【腾讯云国际站】热门产品特价售卖中](https://www.tencentcloud.com/act/pro/cps?intl_cps_key=089aa4824526f51e77e5512f38b8b519)
+
 ## 感谢名单
 
 感谢 [jmzdd](https://github.com/jmzdd) 通过邮箱贡献的滑稽大佬表情包~ 
